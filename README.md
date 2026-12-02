@@ -27,6 +27,12 @@
       <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="50" alt="Codeforces" /></a>
   </p>
 
+  ### 📄 My CV
+  <p align="left">
+    <a href="cv/Mohamed_Abdulnabi_CV_EN.pdf">English (PDF)</a> &nbsp;|&nbsp;
+    <a href="cv/Mohamed_Abdulnabi_CV_AR.pdf">العربية (PDF)</a>
+  </p>
+
   <p align="left">
     <img src="https://github-readme-stats-fast.vercel.app/api?username=MohamedAbdulnabi&show_icons=true&theme=highcontrast&hide_border=true" height="140" alt="GitHub stats" /> &nbsp;
     <img src="https://streak-stats.demolab.com/?user=MohamedAbdulnabi&theme=highcontrast&hide_border=true" height="140" alt="GitHub streak" />
