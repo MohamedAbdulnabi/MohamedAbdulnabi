@@ -22,7 +22,6 @@
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohamedAbdulnabi&show_icons=true&theme=highcontrast&hide_border=true" height="140" alt="GitHub stats" /> &nbsp;
   <img src="https://streak-stats.demolab.com/?user=MohamedAbdulnabi&theme=highcontrast&hide_border=true" height="140" alt="GitHub streak" />
 </p>
 
