@@ -21,6 +21,8 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="50" alt="LinkedIn" /></a> &nbsp;
     <a href="https://wa.me/201017060376">
       <img src="https://cdn.simpleicons.org/whatsapp/25D366" height="50" alt="WhatsApp" /></a> &nbsp;
+    <a href="https://leetcode.com/u/Mohamed_Abdulnabi/">
+      <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="50" alt="LeetCode" /></a> &nbsp;
     <a href="https://codeforces.com/profile/Mohamed_Abdulnabi">
       <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="50" alt="Codeforces" /></a>
   </p>
