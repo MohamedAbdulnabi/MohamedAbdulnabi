@@ -4,26 +4,31 @@
 <div align="center">
   <a href="https://github.com/MohamedAbdulnabi?tab=repositories">
 
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Righteous&size=21&color=2B5A92&center=true&vCenter=true&width=500&height=53&pause=3000&duration=2000&lines=Full-Stack+.NET+%26+Angular+developer;Report+engines+and+enterprise+web+apps;Check+my+open+projects)
+  ![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Righteous&size=21&color=25E045&center=true&vCenter=true&width=500&height=53&pause=3000&duration=2000&lines=Check+my+open+projects;+Follow+for+more+updates)
   </a>
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MohamedAbdulnabi&style=plastic&color=2B5A92" alt="Profile views" />
-</p>
+  <p>
+    <a href="https://github.com/MohamedAbdulnabi">
+      <img src="https://komarev.com/ghpvc/?username=MohamedAbdulnabi&style=plastic&color=0D4430" style="height:27px; object-fit:contain;" alt="Profile views" /></a>
+  </p>
 
-### 📤 Find me on
+  ### 📤 Find me on
+  <p align="left">
+    <a href="mailto:engmohamedabdulnabi@gmail.com">
+      <img src="https://cdn.simpleicons.org/gmail/EA4335" height="50" alt="Email" /></a> &nbsp;
+    <a href="https://www.linkedin.com/in/mohamed-abdulnabi-472803394">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="50" alt="LinkedIn" /></a> &nbsp;
+    <a href="https://wa.me/201017060376">
+      <img src="https://cdn.simpleicons.org/whatsapp/25D366" height="50" alt="WhatsApp" /></a> &nbsp;
+    <a href="https://codeforces.com/profile/Mohamed_Abdulnabi">
+      <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="50" alt="Codeforces" /></a>
+  </p>
 
-<p align="left">
-  <a href="mailto:engmohamedabdulnabi@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Email" /></a> &nbsp;
-  <a href="https://www.linkedin.com/in/mohamed-abdulnabi-472803394">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn" /></a>
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=MohamedAbdulnabi&theme=highcontrast&hide_border=true" height="140" alt="GitHub streak" />
-</p>
+  <p align="left">
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=MohamedAbdulnabi&show_icons=true&theme=highcontrast&hide_border=true" height="140" alt="GitHub stats" /> &nbsp;
+    <img src="https://streak-stats.demolab.com/?user=MohamedAbdulnabi&theme=highcontrast&hide_border=true" height="140" alt="GitHub streak" />
+  </p>
 
 <div align="center">
   <picture>
